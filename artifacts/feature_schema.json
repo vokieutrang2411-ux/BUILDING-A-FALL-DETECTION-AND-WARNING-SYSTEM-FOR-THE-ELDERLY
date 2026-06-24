@@ -1,0 +1,65 @@
+{
+  "model_name": "FallLSTM",
+  "seq_len": 30,
+  "feature_dim": 30,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "threshold": 0.5,
+  "uses_scaler": true,
+  "scaler_path": "/content/drive/MyDrive/fall_detection/artifacts/scaler.pkl",
+  "model_path": "/content/drive/MyDrive/fall_detection/artifacts/fall_lstm.pt",
+  "feature_names": [
+    "bbox_cx",
+    "bbox_cy",
+    "bbox_w",
+    "bbox_h",
+    "aspect_ratio",
+    "area_ratio",
+    "nose_x",
+    "nose_y",
+    "left_shoulder_x",
+    "left_shoulder_y",
+    "right_shoulder_x",
+    "right_shoulder_y",
+    "left_hip_x",
+    "left_hip_y",
+    "right_hip_x",
+    "right_hip_y",
+    "left_knee_x",
+    "left_knee_y",
+    "right_knee_x",
+    "right_knee_y",
+    "left_ankle_x",
+    "left_ankle_y",
+    "right_ankle_x",
+    "right_ankle_y",
+    "torso_angle",
+    "shoulder_hip_y_diff",
+    "hip_ankle_y_diff",
+    "delta_cy",
+    "delta_aspect_ratio",
+    "delta_torso_angle"
+  ],
+  "datasets": {
+    "urfd_processed_dir": "/content/drive/MyDrive/fall_detection/processed",
+    "le2i_processed_dir": "/content/drive/MyDrive/fall_detection/processed_le2i"
+  },
+  "test_metrics": {
+    "loss": 0.14123329653641178,
+    "accuracy": 0.9682539682539683,
+    "precision": 0.8857142857142857,
+    "recall": 0.9393939393939394,
+    "f1": 0.9117647058823529,
+    "confusion_matrix": [
+      [
+        152,
+        4
+      ],
+      [
+        2,
+        31
+      ]
+    ]
+  }
+}

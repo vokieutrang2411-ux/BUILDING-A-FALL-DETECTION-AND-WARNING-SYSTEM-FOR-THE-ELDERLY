@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn[standard]
+sqlalchemy
+python-jose
+passlib
+pydantic
+requests
+opencv-python
+numpy
+torch
+ultralytics
+mediapipe==0.10.9
+groq
